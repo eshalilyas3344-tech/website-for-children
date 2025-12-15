@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMagic - Coding for Kids</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h2>🧙‍♂️ CodeMagic</h2>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to <span class="magic-text">CodeMagic</span>! 🎩✨</h1>
+            <p>Where kids learn coding through magic and games! Make computers do amazing things with your code spells!</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="startLearning()">Start Magic Coding</button>
+                <button class="btn-secondary" onclick="showGames()">Play Coding Games</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="magic-orb"></div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <h2>🎓 Magic Coding Courses</h2>
+        <div class="course-grid">
+            <div class="course-card" onclick="openCourse('variables')">
+                <div class="course-icon">📦</div>
+                <h3>Variables Magic</h3>
+                <p>Learn to store magic powers in variables</p>
+                <div class="difficulty">Beginner</div>
+            </div>
+            
+            <div class="course-card" onclick="openCourse('loops')">
+                <div class="course-icon">🔄</div>
+                <h3>Loop Spells</h3>
+                <p>Repeat magic actions with loops</p>
+                <div class="difficulty">Beginner</div>
+            </div>
+            
+            <div class="course-card" onclick="openCourse('conditions')">
+                <div class="course-icon">🎯</div>
+                <h3>Condition Magic</h3>
+                <p>Make smart decisions with conditions</p>
+                <div class="difficulty">Intermediate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coding Game -->
+    <section id="games" class="coding-game">
+        <h2>🎮 Code Adventure Game</h2>
+        <div class="game-container">
+            <div class="game-board">
+                <div id="player" class="player">🧙‍♂️</div>
+                <div class="target">🏆</div>
+                <div class="obstacle">🌳</div>
+            </div>
+            <div class="code-editor">
+                <h4>Your Magic Code:</h4>
+                <div class="code-blocks">
+                    <div class="code-block" draggable="true" onclick="addCode('moveRight()')">➡️ moveRight()</div>
+                    <div class="code-block" draggable="true" onclick="addCode('moveUp()')">⬆️ moveUp()</div>
+                    <div class="code-block" draggable="true" onclick="addCode('moveDown()')">⬇️ moveDown()</div>
+                    <div class="code-block" draggable="true" onclick="addCode('moveLeft()')">⬅️ moveLeft()</div>
+                </div>
+                <div id="code-area" class="code-area"></div>
+                <button class="run-btn" onclick="runCode()">✨ Cast Spell</button>
+                <button class="clear-btn" onclick="clearCode()">🔄 Clear</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with 💖 for young coders | © 2024 CodeMagic</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
